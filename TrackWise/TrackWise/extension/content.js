@@ -1,0 +1,1 @@
+console.log("TrackWise content script loaded");
